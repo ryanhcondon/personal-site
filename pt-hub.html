@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PT Hub — a team platform Ryan Condon built and runs for his Pro Tour testing team: shared costs, meetings, and decisions in one place.">
+    <title>PT Hub — Ryan Condon</title>
+    <link rel="canonical" href="https://www.ryanhcondon.com/pt-hub.html">
+    <meta property="og:type" content="article">
+    <meta property="og:site_name" content="Ryan Condon">
+    <meta property="og:title" content="PT Hub — a team platform for Pro Tour preparation">
+    <meta property="og:description" content="A case study by Ryan Condon: product design, a data pipeline over published tournament results, cost-splitting maths, Discord automation and a privacy-safe public output, for a Pro Tour testing team.">
+    <meta property="og:url" content="https://www.ryanhcondon.com/pt-hub.html">
+    <meta property="og:image" content="https://www.ryanhcondon.com/content/pt-hub/og.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="PT Hub case study: a matchup matrix, an expense settle-up, a deck board and a meeting availability grid, beside the skills it took.">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip" href="#case">Skip to content</a>
+
+    <!-- Site header -->
+    <header class="site">
+        <a class="brand" href="index.html">Ryan Condon</a>
+        <nav>
+            <a href="index.html#about">About</a>
+            <a href="index.html#experience">Experience</a>
+            <a href="index.html#testimonials">Testimonials</a>
+            <a href="index.html#skills">Skills</a>
+            <a href="index.html#education">Education</a>
+            <a href="portfolio.html" class="nav-active">Portfolio</a>
+            <a href="index.html#links">Connect</a>
+        </nav>
+    </header>
+
+    <main id="case">
+        <section class="hero hero--case">
+            <div class="hero-text">
+                <p class="case-crumb"><a href="portfolio.html#projects">← Portfolio</a></p>
+                <h1 data-edit="case-h1-1" class="hero-title">PT Hub</h1>
+                <p data-edit="case-p-1" class="hero-subtitle">A team platform I built and run for my Pro Tour testing team: one place for the decisions, meetings and money that a few weeks of shared preparation produce.</p>
+                <ul data-edit="case-list-2" class="project-chips case-hero-chips">
+                    <li>Product</li>
+                    <li>Data pipeline</li>
+                    <li>Quantitative</li>
+                    <li>Automation</li>
+                    <li>Privacy</li>
+                </ul>
+            </div>
+            <figure class="case-figure case-hero-shot">
+                <a href="content/pt-hub/hub.webp" class="case-zoom" aria-label="Open full size"><img src="content/pt-hub/hub.webp" width="1600" height="830" alt="A season page titled Demo team — Spring Pro Tour, with cards for Expenses, Team meetings and Deck Board."></a>
+                <figcaption data-edit="case-cap-1"><strong>The season page:</strong> every tool the team uses for one event, behind one sign-in. Screenshots are from a demo season with invented names and numbers; the live tool is private to the team.</figcaption>
+            </figure>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 data-edit="case-h2-3" class="section-title">What it does</h2>
+                <h3 data-edit="case-h3-1" class="case-h3">Splitting a shared house fairly</h3>
+                <p data-edit="case-p-7" class="case-text">People stay different numbers of nights, so an even split is wrong. Anyone logs what they paid for; each person's share is weighted by the nights they stayed, and the tool works out the fewest payments that settle everyone.</p>
+                <div class="case-pair">
+                    <figure class="case-figure">
+                        <a href="content/pt-hub/expenses-list.webp" class="case-zoom" aria-label="Open full size"><img src="content/pt-hub/expenses-list.webp" width="1600" height="1112" loading="lazy" alt="A list of six shared expenses for a team trip: house rental, grocery runs and supplies, with who paid each."></a>
+                        <figcaption data-edit="case-cap-2">What everyone paid for.</figcaption>
+                    </figure>
+                    <figure class="case-figure">
+                        <a href="content/pt-hub/expenses-settle.webp" class="case-zoom" aria-label="Open full size"><img src="content/pt-hub/expenses-settle.webp" width="1600" height="978" loading="lazy" alt="Settle up: seven payments, each person paying Ryan, described as the fewest possible."></a>
+                        <figcaption data-edit="case-cap-3">The fewest payments that clear it.</figcaption>
+                    </figure>
+                </div>
+
+                <h3 data-edit="case-h3-2" class="case-h3">Finding a time across time zones</h3>
+                <p data-edit="case-p-8" class="case-text">Someone proposes a window; everyone marks when they are free, in their own time zone. The page shows the best time so far and who has not answered yet, and reminders in Discord chase the people who have not, so nobody has to.</p>
+                <figure class="case-figure case-figure--narrow">
+                    <a href="content/pt-hub/meetings-everyone.webp" class="case-zoom" aria-label="Open full size"><img src="content/pt-hub/meetings-everyone.webp" width="1050" height="1120" loading="lazy" alt="An availability grid across two evenings, darker where more people are free, with the best time so far: Monday 7:00 pm, four of seven."></a>
+                    <figcaption data-edit="case-cap-4">Everyone's availability, and the best time so far.</figcaption>
+                </figure>
+
+                <h3 data-edit="case-h3-3" class="case-h3">Seeing where the team agrees</h3>
+                <p data-edit="case-p-9" class="case-text">Each player registers one deck for the tournament, and the choice is the biggest decision of the weeks before it. On the Deck Board everyone puts a percentage on each option; the team column averages them, so it is clear at a glance where the team agrees, where it is split, and how that moved as testing went on.</p>
+                <figure class="case-figure">
+                    <a href="content/pt-hub/deck-board.webp" class="case-zoom" aria-label="Open full size"><img src="content/pt-hub/deck-board.webp" width="1600" height="585" loading="lazy" alt="A table of four decks against eight players, each cell the player's percentage, with a team average column."></a>
+                    <figcaption data-edit="case-cap-5">Each person's leaning, and the team's average.</figcaption>
+                </figure>
+
+                <h3 data-edit="case-h3-4" class="case-h3">Reading the field from published results</h3>
+                <p data-edit="case-p-10" class="case-text">The Metagame board reads published tournament results overnight and groups the decklists by what they actually play, so the team knows how often it will face each opponent. Those shares then order the team's matchup estimates: each cell below is the team's win-rate range for one deck against another, with the most-played opponents first.</p>
+                <figure class="case-figure">
+                    <a href="content/pt-hub/notebook-matrix.webp" class="case-zoom" aria-label="Open full size"><img src="content/pt-hub/notebook-matrix.webp" width="1600" height="1296" loading="lazy" alt="A matchup matrix: the team's candidate decks down the side, opposing decks across the top ordered by their share of published results, each cell a win-rate range shaded by whether the team's deck is ahead or behind."></a>
+                    <figcaption data-edit="case-cap-6">From the public Worlds 2026 notebook, where every person is a pseudonym.</figcaption>
+                </figure>
+                <p data-edit="case-p-12" class="case-text">It also has a discussion page for every card in a new set, a searchable decklist library with printable plans, and a logistics survey that tracks who still owes an answer.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container case-prose">
+                <h2 data-edit="case-h2-1" class="section-title">Why I built it</h2>
+                <p data-edit="case-p-2">Before a Pro Tour, a team of players prepares together for weeks: deciding what each person will play, sharing a rented house, meeting to compare notes, and splitting the bills. Most teams run all of that out of a Discord server, where a decision made on Tuesday is buried by Thursday and nobody can find it again.</p>
+                <p data-edit="case-p-3">PT Hub gives each season one place for it. One account follows a player across every season and every tool, and one invite link, pinned once in Discord, brings the whole team in.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container case-prose">
+                <h2 data-edit="case-h2-2" class="section-title">How it grew</h2>
+                <p data-edit="case-p-4">It started as two separate tools. The Deck Board let everyone record how likely they were to register each deck, and the team used it through a real Pro Tour cycle. Expenses replaced a trip spreadsheet that had broken under its own formulas; I checked it against that spreadsheet to the cent before the team relied on it.</p>
+                <p data-edit="case-p-5">Two tools meant two sign-ups, so I put them under one account and one season. The first version had no accounts at all, just a name and a link. That turned out to be the wrong call: people who opened it on a second device rejoined under a new name and split their own history in two, so I added real accounts.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <h2 data-edit="case-h2-5" class="section-title">What went into it</h2>
+                <div class="case-skills">
+                    <div class="case-skill">
+                        <h3 data-edit="case-sk-h-1">Product</h3>
+                        <p data-edit="case-sk-p-1">Built around what the team actually struggled with: a broken spreadsheet, a Discord nobody could search. Two tools merged into one when separate sign-ups got in the way, and accounts added when the no-login version split people in two.</p>
+                    </div>
+                    <div class="case-skill">
+                        <h3 data-edit="case-sk-h-2">Data</h3>
+                        <p data-edit="case-sk-p-2">An overnight pipeline that collects published tournament results, groups decklists into archetypes by their contents, and turns them into the share of the field each deck holds.</p>
+                    </div>
+                    <div class="case-skill">
+                        <h3 data-edit="case-sk-h-3">Quantitative</h3>
+                        <p data-edit="case-sk-p-3">Cost splits weighted by nights stayed and settled in the fewest payments; team averages of everyone's deck leanings; matchup estimates kept as ranges rather than false-precision single numbers.</p>
+                    </div>
+                    <div class="case-skill">
+                        <h3 data-edit="case-sk-h-4">Automation</h3>
+                        <p data-edit="case-sk-p-4">Discord reminders that chase whoever has not answered a meeting or survey, and scheduled jobs that keep the data fresh without anyone's laptop being open.</p>
+                    </div>
+                    <div class="case-skill">
+                        <h3 data-edit="case-sk-h-5">Privacy</h3>
+                        <p data-edit="case-sk-p-5">A private team tool with a public output: the Worlds notebook replaces every person with a stable pseudonym, checked in several review passes before it went live.</p>
+                    </div>
+                    <div class="case-skill">
+                        <h3 data-edit="case-sk-h-6">Running it</h3>
+                        <p data-edit="case-sk-p-6">In use by the team across seasons, so changes ship to real people mid-preparation, and every tool explains itself in plain language instead of needing a walkthrough.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container case-prose">
+                <h2 data-edit="case-h2-4" class="section-title">Built with</h2>
+                <ul data-edit="case-list-1" class="project-chips">
+                    <li>Node.js</li>
+                    <li>Vanilla JS</li>
+                    <li>Supabase</li>
+                    <li>Vercel</li>
+                    <li>GitHub Actions</li>
+                    <li>Discord API</li>
+                </ul>
+                <p data-edit="case-p-11" class="case-text case-more">One public page comes out of it: <a href="https://sanctum-pt-hub.vercel.app/worlds-2026" target="_blank" rel="noopener noreferrer">the team's Worlds 2026 notebook</a>, a season's testing notes published for readers. The tool itself is private to the team, and I'm happy to demo it.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site">
+        <p>&copy; 2026 Ryan Condon</p>
+        <p><a href="mailto:ryanhcondon@gmail.com">ryanhcondon@gmail.com</a></p>
+    </footer>
+
+    <!-- The in-place editor. Inert unless a signed-in session exists. -->
+    <script type="module" src="/assets/edit.js"></script>
+</body>
+</html>

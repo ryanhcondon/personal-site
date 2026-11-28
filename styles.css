@@ -355,8 +355,8 @@ a.portfolio-link:hover { background: var(--accent); color: var(--bg); }
 span.portfolio-link { cursor: default; }
 
 /* The whole card responds, so it is obvious which link goes with which
-   article. Only cards that actually have a link. PT Hub links to its one public
-   page (the Worlds notebook), not to the app, which is behind a team login. */
+   article. Only cards that actually have a link. PT Hub links to its case
+   study (pt-hub.html), not to the app, which is behind a team login. */
 .portfolio-card:has(a.portfolio-link):hover { border-color: var(--accent); }
 .portfolio-card:has(a.portfolio-link):hover .portfolio-card-title { color: var(--accent); }
 
@@ -374,3 +374,39 @@ span.portfolio-link { cursor: default; }
 .more { margin: 1.5rem 0 0; }
 .more a { font-weight: 600; font-size: 0.92rem; text-decoration: none; }
 .more a:hover { text-decoration: underline; }
+
+/* ---- case study (pt-hub.html) ----
+   Prose sits at the reading measure; screenshots run the full page width so
+   the UI in them stays legible. The screenshots are of a dark app, so they
+   carry a hairline border to sit cleanly on the light paper too. */
+.hero--case { padding-bottom: 2.25rem; }
+.case-crumb { margin: 0 0 0.9rem; font-size: 0.9rem; }
+.case-crumb a { text-decoration: none; }
+.case-crumb a:hover { text-decoration: underline; }
+.case-prose > p, .case-text { max-width: var(--measure); color: var(--ink-soft); margin: 0 0 1.2rem; line-height: 1.7; }
+.case-note { font-size: 0.9rem; color: var(--ink-faint); margin: 0 0 1.5rem; }
+.case-h3 { font-size: 1.15rem; font-weight: 600; margin: 2.75rem 0 0.75rem; }
+.case-figure { margin: 0 0 1.5rem; }
+.case-figure img {
+    display: block; width: 100%; height: auto;
+    border: 1px solid var(--rule); border-radius: var(--radius);
+}
+.case-figure figcaption { margin-top: 0.6rem; font-size: 0.88rem; color: var(--ink-faint); }
+.case-figure figcaption strong { color: var(--ink-soft); font-weight: 600; }
+.case-figure--narrow { max-width: 34rem; }
+.case-pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.25rem; }
+.case-pair .case-figure { margin: 0; }
+.case-pair + * { margin-top: 1.5rem; }
+.case-more { margin-top: 1.25rem; }
+.case-zoom { display: block; cursor: zoom-in; }
+/* The hero carries the product itself, so the first screen shows what it is
+   rather than a paragraph about it. */
+.case-hero-shot { flex: 1 1 100%; margin: 0.5rem 0 0; }
+.case-skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.case-skill {
+    background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius);
+    padding: 1.1rem 1.2rem;
+}
+.case-skill h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 0.4rem; }
+.case-skill p { margin: 0; font-size: 0.93rem; line-height: 1.6; color: var(--ink-soft); }
+.case-hero-chips { margin-top: 1.1rem; }

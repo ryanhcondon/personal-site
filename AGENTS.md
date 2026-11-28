@@ -85,10 +85,38 @@ node --test "tests/*.test.js"    # 26 tests — run before and after touching li
 git pull                         # ALWAYS, before local work
 ```
 
+## The PT Hub case study
+
+`pt-hub.html` is for employers who do not know Magic, so it leads with the
+tools anyone can read (expenses, meetings), explains the Magic ones in plain
+terms, and ends on a "What went into it" grid of skill areas. The matchup
+matrix screenshot is real data, from the public notebook, which is already
+pseudonymous; every other screenshot is the demo season.
+
+- **Every screenshot is of a DEMO season with invented names and numbers.**
+  PT Hub's own smoke test uses real teammates' names and a real trip's
+  expenses, so it is not a source. `scripts/pt-hub-demo/` holds the seed and
+  capture scripts. Run PT Hub with `PTHUB_WAREHOUSE_DRIVER=sqlite`,
+  `STORAGE_DRIVER=fs`, `PTHUB_NO_DISCORD=1` and a throwaway `PTHUB_DATA` (see
+  pt-hub's AGENTS.md: without the SQLite override, a local run reads and writes
+  production). Captures are 2x PNG from headless Chrome, cropped and
+  converted to WebP with `cwebp`.
+- **The meetings shot is cropped short of its right-hand note** on purpose. A
+  demo season has no Discord channel, so the note says nothing can chase
+  people, which contradicts the copy.
+- **It opens on the product, not a paragraph**: the season-page screenshot sits
+  in the hero, and the story ("Why I built it", "How it grew") comes after the
+  screenshots.
+- **It is the only page with link-preview tags** (`og:*`, `twitter:card`),
+  using `content/pt-hub/og.jpg` at 1200x630: a collage of four screens beside
+  the skill areas, rendered from an HTML page in headless Chrome. JPEG on purpose: some unfurlers
+  do not read WebP. The URLs are absolute, so they only work once deployed.
+- The page is in `PAGES`, so the in-place editor works on it like the others.
+
 ## Still to do
 
 - Writing samples on the portfolio (and the matching skill-line links on
   home) point at `rcmtg.com/p/<slug>/`. The Connect Patreon card stays
-  `patreon.com/ryancmtg`. **PT Hub's card links only to its one public page, the Worlds 2026 notebook
-  (`sanctum-pt-hub.vercel.app/worlds-2026`)** — never to the app itself, which is
-  behind a team login.
+  `patreon.com/ryancmtg`. **PT Hub's card links to its case study, `pt-hub.html`** — never to the app
+  itself, which is behind a team login. The case study links the one public
+  page PT Hub has, the Worlds 2026 notebook.

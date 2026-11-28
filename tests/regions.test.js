@@ -69,7 +69,7 @@ test('listRegions reports ids in source order', () => {
 });
 
 // The real files are the case that actually matters.
-for (const file of ['index.html', 'portfolio.html']) {
+for (const file of ['index.html', 'portfolio.html', 'pt-hub.html']) {
   test(`every region in ${file} round-trips unchanged`, () => {
     const html = readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
     const ids = listRegions(html);
@@ -82,7 +82,7 @@ for (const file of ['index.html', 'portfolio.html']) {
 
 // The invariant that a live page paid for: a marked region must not contain
 // another marked region. Saving a container flattens its children.
-for (const file of ['index.html', 'portfolio.html']) {
+for (const file of ['index.html', 'portfolio.html', 'pt-hub.html']) {
   test(`no region in ${file} contains another region`, () => {
     const html = readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
     for (const id of listRegions(html)) {

@@ -71,7 +71,7 @@ test('structural tags are still stripped outside a list region', () => {
 import { readFileSync } from 'node:fs';
 import { listRegions, findRegion, readRegion } from '../lib/regions.js';
 
-for (const file of ['index.html', 'portfolio.html']) {
+for (const file of ['index.html', 'portfolio.html', 'pt-hub.html']) {
   test(`every list in ${file} is already in canonical form`, () => {
     const html = readFileSync(new URL(`../${file}`, import.meta.url), 'utf8');
     for (const id of listRegions(html)) {
