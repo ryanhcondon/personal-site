@@ -355,8 +355,8 @@ a.portfolio-link:hover { background: var(--accent); color: var(--bg); }
 span.portfolio-link { cursor: default; }
 
 /* The whole card responds, so it is obvious which link goes with which
-   article. Only cards that actually have a link — PT Hub has none, and should
-   not pretend otherwise. */
+   article. Only cards that actually have a link. PT Hub links to its one public
+   page (the Worlds notebook), not to the app, which is behind a team login. */
 .portfolio-card:has(a.portfolio-link):hover { border-color: var(--accent); }
 .portfolio-card:has(a.portfolio-link):hover .portfolio-card-title { color: var(--accent); }
 

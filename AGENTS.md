@@ -89,4 +89,6 @@ git pull                         # ALWAYS, before local work
 
 - Writing samples on the portfolio (and the matching skill-line links on
   home) point at `rcmtg.com/p/<slug>/`. The Connect Patreon card stays
-  `patreon.com/ryancmtg`. **PT Hub stays unlinked on purpose.**
+  `patreon.com/ryancmtg`. **PT Hub's card links only to its one public page, the Worlds 2026 notebook
+  (`sanctum-pt-hub.vercel.app/worlds-2026`)** — never to the app itself, which is
+  behind a team login.
